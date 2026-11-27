@@ -1,0 +1,13 @@
+# Banned words - one word or phrase per line. Lines starting with # are ignored.
+# The check is not case sensitive and only matches whole words.
+idiot
+stupid
+dumb
+crap
+damn
+hate
+bomb
+weapon
+kill
+hack
+steal

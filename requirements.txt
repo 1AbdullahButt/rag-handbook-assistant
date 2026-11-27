@@ -1,0 +1,7 @@
+streamlit
+chromadb
+pypdf
+python-docx
+groq
+pandas
+pysqlite3-binary; sys_platform == "linux"
