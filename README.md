@@ -74,3 +74,10 @@ The first start downloads the small embedding model (about 80 MB).
 - Search is by meaning only. Exact codes or IDs can be missed.
 - Scanned PDFs (pictures of text) have no readable text and are not supported.
 - The similarity threshold is a starting value. Tune it with your own questions.
+
+
+## Screenshots
+
+- `screenshot.png` - answer with a source citation and the retrieved chunk
+- `screenshot_not_found.png` - off-topic question gets the "couldn't find it" reply
+- `screenshot_banned_word.png` - banned-word question gets a polite refusal
