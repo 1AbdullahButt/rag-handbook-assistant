@@ -1,5 +1,7 @@
 # 📚 Company Handbook Assistant (RAG)
 
+**🔗 Live app:** https://rag-handbook-assistant.streamlit.app/
+
 A Retrieval-Augmented Generation (RAG) assistant that answers questions **only from my own documents**.
 
 **Topic:** the employee handbook of *Brightwave Technologies*, a **made-up** company (no private or real data).
